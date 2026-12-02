@@ -1,0 +1,12 @@
+# release builds go on GitHub Releases / itch, not in git
+*.zip
+*.mp4
+build/
+dist/
+*.spec
+__pycache__/
+# saves (never commit)
+settings.json
+records.json
+profile.json
+crash.log
